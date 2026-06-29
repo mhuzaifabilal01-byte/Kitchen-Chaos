@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fa92aa1f7962794d8d46942a3a6e968, type: 3}
+  m_Name: Cheese.CheeseSlices
+  m_EditorClassIdentifier: 
+  input: {fileID: 11400000, guid: 4fd9a867e7df7054eadc4bcc6019b8ee, type: 2}
+  output: {fileID: 11400000, guid: 6fce11f24ea32d34a9899ba2402a342a, type: 2}
+  maxCuttingSlice: 3
